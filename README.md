@@ -3,7 +3,8 @@
 Telegram-бот для сбора текстовых записей о финансовых операциях, их парсинга и пересчёта сумм в кыргызские сомы (`KGS`) с помощью отдельного модуля `parser.py`.
 
 ## Links
-- **Presentation:** [Ссылка на презентацию](YOUR_PRESENTATION_LINK)
+- **Presentation:[Uploading Finansovyj-pomoshnik-v-Telegram.pptx…]()
+
 - **Video Walkthrough (20 min):** [Ссылка на видеоразбор](YOUR_VIDEO_LINK)
 
 ## Overview
