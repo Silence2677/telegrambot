@@ -1,0 +1,10 @@
+Received +1500 USD salary
+-500 KGS coffee
+Paid 20 EUR taxi
++120.50 USD freelance
+   Salary 300 USD   
+coffee without amount
+100 XYZ unknown currency
+
++50 USD bonus
+-1000 KGS rent
