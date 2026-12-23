@@ -1,0 +1,11 @@
+1. [INCOME] | 1500.00 USD -> KGS | salary
+2. [EXPENSE/OUTCOME] | 500.00 KGS | coffee
+3. [EXPENSE/OUTCOME] | 20.00 EUR -> KGS | taxi
+4. [INCOME] | 120.50 USD -> KGS | freelance
+5. [INCOME] | 300.00 USD -> KGS | Salary
+6. [UNKNOWN] | coffee without amount
+7. [NO_RATE] | 100.00 XYZ | unknown currency
+8. (empty line - skipped)
+9. [INCOME] | 50.00 USD -> KGS | bonus
+10. [EXPENSE/OUTCOME] | 1000.00 KGS | rent
+Summary: Total Income, Total Outcome, Net Balance, Flagged
