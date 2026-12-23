@@ -5,7 +5,7 @@ Telegram-бот для сбора текстовых записей о фина�
 ## Links
 - **Presentation:https://drive.google.com/drive/folders/1R6TTwaZz4C7SXPvotfwSM6evON8Xnbqo?usp=drive_link
 
-- **Video Walkthrough (20 min):** [Ссылка на видеоразбор](YOUR_VIDEO_LINK)
+- **Video Walkthrough (20 min):** https://drive.google.com/drive/folders/1X4tWROW0NdM_VHTcVVb3fyXpnebDHRqX?usp=drive_link
 
 ## Overview
 ### Problem & Design
